@@ -52,7 +52,7 @@ viewButtons.forEach(b=>b.addEventListener('click',()=>{
 $('theme-filters').addEventListener('click',e=>{
   const b=e.target.closest('[data-clear-theme]');if(b)setTheme(b.dataset.clearTheme);
 });
-function media(p){if(p.comparison){return `<div><div class="compare" style="--split:${state.get(p.id+'-split')??52}%"><img src="${esc(p.comparison.input)}" alt="Input image from DiffusionEdge paper" loading="lazy"><img class="after" src="${esc(p.comparison.output)}" alt="DiffusionEdge prediction from paper" loading="lazy"><div class="split"></div><div class="handle">‹ ›</div><span class="label left">INPUT</span><span class="label right">OURS</span><input type="range" min="0" max="100" value="${state.get(p.id+'-split')??52}" data-compare="${esc(p.id)}" aria-label="Compare input image and DiffusionEdge prediction"></div><div class="compare-caption"><span>Drag to compare · paper crop</span><button data-figure="${esc(p.id)}">Full figure ↗</button></div></div>`}if(p.motion&&p.motion.src&&p.image){const poster=esc(p.cover||p.image);return `<div class="media motion">${p.motion.type==='gif'?`<img src="${esc(p.motion.src)}" alt="${esc(p.short)} animated research demo" loading="lazy">`:`<video muted loop playsinline controls preload="metadata" poster="${poster}" src="${esc(p.motion.src)}" aria-label="${esc(p.short)} research demo video"></video>`}</div>`}if(p.image){return `<button class="media" data-figure="${esc(p.id)}" aria-label="View full research figure for ${esc(p.short)}"><img loading="lazy" src="${esc(p.cover||p.image)}" alt="${esc(p.short)} research figure"><span class="expand" aria-hidden="true">↗</span></button>`}return `<div class="media missing"><span class="short">${esc(p.short)}</span><small>MEDIA TO BE ADDED</small></div>`}
+function media(p){if(p.comparison){return `<div><div class="compare" style="--split:${state.get(p.id+'-split')??52}%"><img src="${esc(p.comparison.input)}" alt="Input image from DiffusionEdge paper" loading="lazy"><img class="after" src="${esc(p.comparison.output)}" alt="DiffusionEdge prediction from paper" loading="lazy"><div class="split"></div><div class="handle">‹ ›</div><span class="label left">INPUT</span><span class="label right">OURS</span><input type="range" min="0" max="100" value="${state.get(p.id+'-split')??52}" data-compare="${esc(p.id)}" aria-label="Compare input image and DiffusionEdge prediction"></div><div class="compare-caption"><span>Drag to compare · paper crop</span><button data-figure="${esc(p.id)}">Full figure ↗</button></div></div>`}if(p.motion&&p.motion.src&&p.image){const poster=esc(p.cover||p.image);return `<div class="media motion">${p.motion.type==='gif'?`<img src="${esc(p.motion.src)}" alt="${esc(p.short)} animated research demo" loading="lazy">`:`<video autoplay muted loop playsinline controls preload="auto" poster="${poster}" src="${esc(p.motion.src)}" aria-label="${esc(p.short)} research demo video"></video>`}</div>`}if(p.image){return `<button class="media" data-figure="${esc(p.id)}" aria-label="View full research figure for ${esc(p.short)}"><img loading="lazy" src="${esc(p.cover||p.image)}" alt="${esc(p.short)} research figure"><span class="expand" aria-hidden="true">↗</span></button>`}return `<div class="media missing"><span class="short">${esc(p.short)}</span><small>MEDIA TO BE ADDED</small></div>`}
 function bib(p){return p.bibtex||`@misc{${p.id}${p.year},\n  title = {${p.title}},\n  author = {${p.authors.replace(/[*†]/g,'').split(', ').join(' and ')}},\n  year = {${p.year}},\n  note = {${p.venue}}\n}`};function detail(p){const s=state.get(p.id);if(!s)return '';return s==='abstract'?`<div class="detail" id="detail-${p.id}"><p>${esc(p.abstract||p.desc)}</p>${!p.abstract?'<small>Research summary · full abstract to be added.</small>':''}</div>`:`<div class="detail" id="detail-${p.id}">${p.bibtex?'':'<small>Draft BibTeX from existing metadata · verify before citing.</small>'}<pre>${esc(bib(p))}</pre><button data-copy-bib="${p.id}">Copy BibTeX</button></div>`};function row(p){
   const s=state.get(p.id);
   const id=esc(p.id);
@@ -69,37 +69,15 @@ function bib(p){return p.bibtex||`@misc{${p.id}${p.year},\n  title = {${p.title}
     </div>
   </article>`;
 }
-// Video demos are silent loops and play only while visible; native controls
-// remain available, including when the visitor prefers reduced motion.
-let videoObserver;
-const visibleVideos=new Set();
-function playVideo(v){
-  if(!reduced.matches&&!document.hidden&&v.isConnected)v.play().catch(()=>{});
-}
+// Start all research videos automatically after initial rendering or filtering.
 function bindVideos(){
-  if(videoObserver)videoObserver.disconnect();
-  visibleVideos.clear();
-  const videos=document.querySelectorAll('.motion video');
-  if(!('IntersectionObserver' in window))return;
-  videoObserver=new IntersectionObserver(entries=>{
-    for(const {target:v,isIntersecting,intersectionRatio} of entries){
-      if(isIntersecting&&intersectionRatio>=0.35){
-        visibleVideos.add(v);playVideo(v);
-      }else{
-        visibleVideos.delete(v);v.pause();
-      }
-    }
-  },{threshold:[0,0.35]});
-  videos.forEach(v=>videoObserver.observe(v));
+  document.querySelectorAll('.motion video').forEach(v=>{
+    v.defaultMuted=true;
+    v.muted=true;
+    v.loop=true;
+    v.play().catch(()=>{}); // Native controls remain available if autoplay is blocked.
+  });
 }
-document.addEventListener('visibilitychange',()=>{
-  if(document.hidden)visibleVideos.forEach(v=>v.pause());
-  else visibleVideos.forEach(playVideo);
-});
-if(reduced.addEventListener)reduced.addEventListener('change',()=>{
-  if(reduced.matches)visibleVideos.forEach(v=>v.pause());
-  else visibleVideos.forEach(playVideo);
-});
 function render(){
   const q=$('search').value.trim().toLowerCase();
   const pool=sorted.filter(p=>(!activeThemes.size||activeThemes.has(p.theme))&&
