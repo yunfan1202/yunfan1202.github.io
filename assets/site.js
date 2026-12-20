@@ -17,7 +17,7 @@ const sorted=[...papers].sort((a,b)=>{
 });
 const safeUrl=u=>/^https?:\/\//i.test(u)?esc(u):'#';const link=(name,u)=>`<a href="${safeUrl(u)}" target="_blank" rel="noopener noreferrer">${esc(name)} <span aria-hidden="true">↗</span></a>`;
 function notify(text){$('toast').textContent=text;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),1700)}async function copy(text){try{await navigator.clipboard.writeText(text);return true}catch{const el=document.createElement('textarea');el.value=text;el.style.position='fixed';el.style.opacity='0';document.body.append(el);el.select();let ok=false;try{ok=document.execCommand('copy')}catch{}el.remove();return ok}}
-// A research theme is a direct entry into the corresponding publications.
+// Research themes are independent, non-navigating publication filters.
 const themeButtons=[...document.querySelectorAll('.theme')];
 const viewButtons=[...document.querySelectorAll('[data-view]')];
 function syncThemes(){
@@ -31,18 +31,13 @@ function resetAuthor(){
   firstOnly=false;
   $('first-toggle').setAttribute('aria-pressed','false');
 }
-function setTheme(key,jump=false){
-  const wasActive=activeThemes.has(key);
-  activeThemes.clear();
-  if(!wasActive)activeThemes.add(key);
+function setTheme(key){
+  if(activeThemes.has(key))activeThemes.delete(key);
+  else activeThemes.add(key);
   syncThemes();
-  if(jump){
-    setView('all');resetAuthor();$('search').value='';
-  }
   render();
-  if(jump)$('papers').scrollIntoView({behavior:reduced.matches?'instant':'smooth',block:'start'});
 }
-themeButtons.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.theme,true)));
+themeButtons.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.theme)));
 viewButtons.forEach(b=>b.addEventListener('click',()=>{
   setView(b.dataset.view);
   // Choosing All explicitly clears the theme filter as well.
