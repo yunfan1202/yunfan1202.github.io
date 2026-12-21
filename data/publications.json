@@ -83,6 +83,29 @@
     "cover": "papers/2026-ACM MM-SceneMat：Procedural Material Authoring for Multi-Object 3D Scenes via Reference-Guided Optimization/media/cover.webp"
   },
   {
+    "id": "style",
+    "short": "StyleGallery",
+    "title": "StyleGallery: Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References",
+    "authors": "Boyu He*, Yunfan Ye*, Chang Liu, Weishang Wu, Fang Liu†, Zhiping Cai†",
+    "venue": "CVPR",
+    "year": 2026,
+    "theme": "generation",
+    "desc": "StyleGallery enables training-free, region-aware style transfer from arbitrary image references. Semantic clustering and matching allow personalized local stylization while preserving the global content structure.",
+    "links": {
+      "Paper": "https://openaccess.thecvf.com/content/CVPR2026/html/He_StyleGallery_Training-free_and_Semantic-aware_Personalized_Style_Transfer_from_Arbitrary_Image_CVPR_2026_paper.html",
+      "Preprint": "https://arxiv.org/abs/2603.10354",
+      "Project Page": "https://iiiiiiiword.github.io/SG-project-page/",
+      "Code": "https://github.com/iiiiiiiword/StyleGallery"
+    },
+    "image": "papers/2026-CVPR-StyleGallery：Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References/media/main.webp",
+    "category": "ai",
+    "selected": true,
+    "abstract": "Despite the advancements in diffusion-based image style transfer, existing methods are commonly limited by 1) semantic gap: the style reference could miss proper content semantics, causing uncontrollable stylization; 2) reliance on extra constraints (e.g., semantic masks) restricting applicability; 3) rigid feature associations lacking adaptive global-local alignment, failing to balance fine-grained stylization and global content preservation. These limitations, particularly the inability to flexibly leverage style inputs, fundamentally restrict style transfer in terms of personalization, accuracy, and adaptability. To address these, we propose StyleGallery, a training-free and semantic-aware framework that supports arbitrary reference images as input and enables effective personalized customization. It comprises three core stages: semantic region segmentation (adaptive clustering on latent diffusion features to divide regions without extra inputs); clustered region matching (block filtering on extracted features for precise alignment); and style transfer optimization (energy function-guided diffusion sampling with regional style loss to optimize stylization). Experiments on our introduced benchmark demonstrate that StyleGallery outperforms state-of-the-art methods in content structure preservation, regional stylization, interpretability, and personalized customization, particularly when leveraging multiple style references. The source code and dataset are available at https://github.com/iiiiiiiword/StyleGallery.",
+    "bibtex": "",
+    "cover": "papers/2026-CVPR-StyleGallery：Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References/media/cover.webp",
+    "date": "2026-06"
+  },
+  {
     "id": "vps",
     "short": "Video Plot Segmentation",
     "title": "Video plot segmentation",
@@ -99,70 +122,8 @@
     "selected": false,
     "abstract": "We present Video Plot Segmentation, a novel and fundamental task in video understanding that aims to automatically extract semantically coherent segments from videos, each corresponding to distinct narrative or thematic units. This task requires in-depth analysis and comprehension of video content and is motivated by the need for higher-level structural representations in video understanding. To tackle this challenging task, we introduce MangNet, the first benchmark for Video Plot Segmentation annotated by professional video editors. MangNet is designed to assess models’ ability to capture narrative coherence and to objectively evaluate plot segmentation performance. Furthermore, we propose the Cluster Vision Transformer (CiT), a model tailored for plot segmentation by modeling the consistency of narrative elements (i.e., characters, objects, and backgrounds) across different scenes while integrating spatio-temporal information. CiT operates primarily through ClusterAttention blocks consisting of two stages: a Cluster Stage, which captures correlations among characters, objects, and backgrounds by clustering spatial video tokens with dynamically updated cluster centers during training, and a Separate Attention Stage, which emphasizes plot discontinuities by applying self-attention over cluster tokens in spatio-temporal dimensions. Experimental results demonstrate that CiT achieves consistent improvements on the Video Plot Segmentation task and effectively delineates plot boundaries.",
     "bibtex": "",
-    "date": "2026-08",
+    "date": "2026-04-09",
     "cover": "papers/2026-ESWA-Video plot segmentation/media/cover.webp"
-  },
-  {
-    "id": "starburst",
-    "short": "StarBurst",
-    "title": "StarBurst: Aiding Design Ideation Through AI-Generated Remote Associations",
-    "authors": "Pengfei Zhang*, Runqi Fang*, Fang Liu†, Yunfan Ye, Shenglan Cui, Ming Yin",
-    "venue": "International Journal of Human–Computer Interaction",
-    "year": 2026,
-    "theme": "design",
-    "desc": "StarBurst helps designers generate unexpected associations from images, explore their connections, and integrate them into design ideas. User studies demonstrate support for more diverse and creative ideation.",
-    "links": {
-      "Paper": "https://doi.org/10.1080/10447318.2025.2582774"
-    },
-    "image": "papers/2026-IJHCI-StarBurst：Aiding Design Ideation Through AI-Generated Remote Associations/media/main.webp",
-    "category": "hci",
-    "selected": false,
-    "abstract": "Remote associations play a crucial role in enhancing creativity during design ideation, yet designers face challenges in effectively creating and integrating them. Our formative study (N = 5) shows the potential of AI-generated remote associations to facilitate this process, but there are still challenges to understand and apply them. To address these, we propose StarBurst, which supports design ideation through AI-generated remote associations. It consists of three core components: (1) generating diverse remote associations from images to expand creative possibilities; (2) constructing an attribute map to explore connections between associative elements; and (3) providing suggestions to integrate these associations into the final design idea. Through two forms of user studies (N = 32, N = 16), we found that StarBurst outperformed designers in generating remote associations and provided more effective support for diverse and creative idea development compared to the baseline system. Additionally, we discussed how users’ usage patterns and perceptions influence StarBurst’s effectiveness.",
-    "bibtex": "",
-    "date": "2026-07-03",
-    "cover": "papers/2026-IJHCI-StarBurst：Aiding Design Ideation Through AI-Generated Remote Associations/media/cover.webp"
-  },
-  {
-    "id": "style",
-    "short": "StyleGallery",
-    "title": "StyleGallery: Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References",
-    "authors": "Boyu He*, Yunfan Ye*, Chang Liu, Weishang Wu, Fang Liu†, Zhiping Cai†",
-    "venue": "CVPR",
-    "year": 2026,
-    "theme": "generation",
-    "desc": "StyleGallery enables training-free, region-aware style transfer from arbitrary image references. Semantic clustering and matching allow personalized local stylization while preserving the global content structure.",
-    "links": {
-      "Paper": "https://openaccess.thecvf.com/content/CVPR2026/html/He_StyleGallery_Training-free_and_Semantic-aware_Personalized_Style_Transfer_from_Arbitrary_Image_CVPR_2026_paper.html",
-      "Project Page": "https://iiiiiiiword.github.io/SG-project-page/",
-      "Code": "https://github.com/iiiiiiiword/StyleGallery"
-    },
-    "image": "papers/2026-CVPR-StyleGallery：Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References/media/main.webp",
-    "category": "ai",
-    "selected": true,
-    "abstract": "Despite the advancements in diffusion-based image style transfer, existing methods are commonly limited by 1) semantic gap: the style reference could miss proper content semantics, causing uncontrollable stylization; 2) reliance on extra constraints (e.g., semantic masks) restricting applicability; 3) rigid feature associations lacking adaptive global-local alignment, failing to balance fine-grained stylization and global content preservation. These limitations, particularly the inability to flexibly leverage style inputs, fundamentally restrict style transfer in terms of personalization, accuracy, and adaptability. To address these, we propose StyleGallery, a training-free and semantic-aware framework that supports arbitrary reference images as input and enables effective personalized customization. It comprises three core stages: semantic region segmentation (adaptive clustering on latent diffusion features to divide regions without extra inputs); clustered region matching (block filtering on extracted features for precise alignment); and style transfer optimization (energy function-guided diffusion sampling with regional style loss to optimize stylization). Experiments on our introduced benchmark demonstrate that StyleGallery outperforms state-of-the-art methods in content structure preservation, regional stylization, interpretability, and personalized customization, particularly when leveraging multiple style references. The source code and dataset are available at https://github.com/iiiiiiiword/StyleGallery.",
-    "bibtex": "",
-    "cover": "papers/2026-CVPR-StyleGallery：Training-free and Semantic-aware Personalized Style Transfer from Arbitrary Image References/media/cover.webp",
-    "date": "2026-06"
-  },
-  {
-    "id": "nonlocal",
-    "short": "Non-Local 4D CT",
-    "title": "Non-Local Guided Neural Fields for 4D CT Reconstruction",
-    "authors": "Qingyang Zhou, Yunfan Ye†, Zhihuang Liu, Chang Liu, Zhiping Cai",
-    "venue": "IEEE TCSVT",
-    "year": 2026,
-    "date": "2026-02",
-    "theme": "visual",
-    "desc": "NG-NeRF combines 3D and 4D hash grids with non-local attention to distinguish static and dynamic regions, improving reconstruction quality in complex medical and industrial CT scenes.",
-    "links": {
-      "Paper": "https://doi.org/10.1109/TCSVT.2025.3600922"
-    },
-    "image": "papers/2026-IEEE TCSVT-Non-Local Guided Neural Fields for 4D CT Reconstruction/media/main.webp",
-    "cover": "papers/2026-IEEE TCSVT-Non-Local Guided Neural Fields for 4D CT Reconstruction/media/cover.webp",
-    "category": "ai",
-    "selected": false,
-    "abstract": "Dynamic CT reconstruction plays a crucial role in both medical and industrial applications. However, existing 4D CT reconstruction methods typically rely on complex regularization techniques or external large-scale training datasets, posing challenges for reconstruction quality and generalization when handling complex object motion and varied imaging modes. Neural Radiance Fields (NeRF) offer a promising approach to dynamic CT reconstruction, but existing NeRF-based methods often assume that the scene is low-rank, limiting their representation capabilities. To address these issues, we propose NG-NeRF. First, we combine 3D and 4D hash grids for scene representation, effectively reducing temporal redundancy in static regions of dynamic scenes while improving the model’s representation capabilities and efficiency. Next, we design a non-local hash attention module to establish non-local dependencies between the features of different hash grids. This guides the model to adaptively select features based on hash table load information, significantly alleviating hash collisions and achieving the decoupling of dynamic and static regions. Besides, we introduce global continuity by employing mask positional encoding, which helps reduce the noise often introduced by grid features. Our experimental results on medical and industrial datasets demonstrate that the proposed method outperforms existing state-of-the-art methods by 5.84 dB and 3.4 dB, respectively, and exhibits excellent generalization ability across different 4D CT scenarios.",
-    "bibtex": ""
   },
   {
     "id": "rag",
@@ -191,19 +152,39 @@
     "title": "PIDINet-MC: Real-Time Multi-Class Edge Detection with PiDiNet",
     "authors": "Mingming Huang, Yunfan Ye†, Zhiping Cai",
     "venue": "Computers, Materials & Continua",
-    "year": 2026,
+    "year": 2025,
     "theme": "visual",
     "desc": "A lightweight PiDiNet-based model predicts edges caused by changes in reflectance, illumination, surface normals, and depth in real time, using dynamic class balancing to improve semantic edge detection.",
     "links": {
       "Paper": "https://doi.org/10.32604/cmc.2025.072399"
     },
-    "image": "papers/2026-CMC-PIDINet-MC：Real-Time Multi-Class Edge Detection with PiDiNet/media/main.webp",
+    "image": "papers/2025-CMC-PIDINet-MC：Real-Time Multi-Class Edge Detection with PiDiNet/media/main.webp",
     "category": "ai",
     "selected": false,
     "abstract": "As a fundamental component in computer vision, edges can be categorized into four types based on discontinuities in reflectance, illumination, surface normal, or depth. While deep CNNs have significantly advanced generic edge detection, real-time multi-class semantic edge detection under resource constraints remains challenging. To address this, we propose a lightweight framework based on PiDiNet that enables fine-grained semantic edge detection. Our model simultaneously predicts background and four edge categories from full-resolution inputs, balancing accuracy and efficiency. Key contributions include: a multi-channel output structure expanding binary edge prediction to five classes, supported by a deep supervision mechanism; a dynamic class-balancing strategy combining adaptive weighting with physical priors to handle extreme class imbalance; and maintained architectural efficiency enabling real-time inference. Extensive evaluations on BSDS-RIND show our approach achieves accuracy competitive with state-of-the-art methods while operating in real time.",
     "bibtex": "",
-    "date": "2026",
-    "cover": "papers/2026-CMC-PIDINet-MC：Real-Time Multi-Class Edge Detection with PiDiNet/media/cover.webp"
+    "date": "2025-12-09",
+    "cover": "papers/2025-CMC-PIDINet-MC：Real-Time Multi-Class Edge Detection with PiDiNet/media/cover.webp"
+  },
+  {
+    "id": "starburst",
+    "short": "StarBurst",
+    "title": "StarBurst: Aiding Design Ideation Through AI-Generated Remote Associations",
+    "authors": "Pengfei Zhang*, Runqi Fang*, Fang Liu†, Yunfan Ye, Shenglan Cui, Ming Yin",
+    "venue": "International Journal of Human–Computer Interaction",
+    "year": 2025,
+    "theme": "design",
+    "desc": "StarBurst helps designers generate unexpected associations from images, explore their connections, and integrate them into design ideas. User studies demonstrate support for more diverse and creative ideation.",
+    "links": {
+      "Paper": "https://doi.org/10.1080/10447318.2025.2582774"
+    },
+    "image": "papers/2025-IJHCI-StarBurst：Aiding Design Ideation Through AI-Generated Remote Associations/media/main.webp",
+    "category": "hci",
+    "selected": false,
+    "abstract": "Remote associations play a crucial role in enhancing creativity during design ideation, yet designers face challenges in effectively creating and integrating them. Our formative study (N = 5) shows the potential of AI-generated remote associations to facilitate this process, but there are still challenges to understand and apply them. To address these, we propose StarBurst, which supports design ideation through AI-generated remote associations. It consists of three core components: (1) generating diverse remote associations from images to expand creative possibilities; (2) constructing an attribute map to explore connections between associative elements; and (3) providing suggestions to integrate these associations into the final design idea. Through two forms of user studies (N = 32, N = 16), we found that StarBurst outperformed designers in generating remote associations and provided more effective support for diverse and creative idea development compared to the baseline system. Additionally, we discussed how users’ usage patterns and perceptions influence StarBurst’s effectiveness.",
+    "bibtex": "",
+    "date": "2025-12-01",
+    "cover": "papers/2025-IJHCI-StarBurst：Aiding Design Ideation Through AI-Generated Remote Associations/media/cover.webp"
   },
   {
     "id": "waterbeauty",
@@ -236,7 +217,9 @@
     "desc": "HumanSAM distinguishes spatial, appearance, and motion anomalies in human-centric forged videos by fusing video and depth features. It also introduces an annotated benchmark for fine-grained forgery classification.",
     "links": {
       "Paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_HumanSAM_Classifying_Human-centric_Forgery_Videos_in_Human_Spatial_Appearance_and_ICCV_2025_paper.html",
-      "Project Page": "https://dejian-lc.github.io/humansam/"
+      "Preprint": "https://arxiv.org/abs/2507.19924",
+      "Project Page": "https://dejian-lc.github.io/humansam/",
+      "Code": "https://github.com/dejian-lc/humansam"
     },
     "image": "papers/2025-ICCV-HumanSAM：Classifying Human-centric Forgery Videos in Human Spatial, Appearance, and Motion Anomaly/media/main.jpg",
     "cover": "papers/2025-ICCV-HumanSAM：Classifying Human-centric Forgery Videos in Human Spatial, Appearance, and Motion Anomaly/media/cover.webp",
@@ -245,6 +228,46 @@
     "abstract": "Numerous synthesized videos from generative models, especially human-centric ones that simulate realistic human actions, pose significant threats to human information security and authenticity. While progress has been made in binary forgery video detection, the lack of fine-grained understanding of forgery types raises concerns regarding both reliability and interpretability, which are critical for real-world applications. To address this limitation, we propose HumanSAM, a new framework that builds upon the fundamental challenges of video generation models. Specifically, HumanSAM aims to classify human-centric forgeries into three distinct types of artifacts commonly observed in generated content: spatial, appearance, and motion anomaly. To better capture the features of geometry, semantics and spatiotemporal consistency, we propose to generate the human forgery representation by fusing two branches of video understanding and spatial depth. We also adopt a rank-based confidence enhancement strategy during the training process to learn more robust representation by introducing three prior scores. For training and evaluation, we construct the first public benchmark, the Human-centric Forgery Video (HFV) dataset, with all types of forgeries carefully annotated semi-automatically. In our experiments, HumanSAM yields promising results in comparison with state-of-the-art methods, both in binary and multi-class forgery classification.",
     "bibtex": "",
     "date": "2025-10-19"
+  },
+  {
+    "id": "nonlocal",
+    "short": "Non-Local 4D CT",
+    "title": "Non-Local Guided Neural Fields for 4D CT Reconstruction",
+    "authors": "Qingyang Zhou, Yunfan Ye†, Zhihuang Liu, Chang Liu, Zhiping Cai",
+    "venue": "IEEE TCSVT",
+    "year": 2025,
+    "date": "2025-08-20",
+    "theme": "visual",
+    "desc": "NG-NeRF combines 3D and 4D hash grids with non-local attention to distinguish static and dynamic regions, improving reconstruction quality in complex medical and industrial CT scenes.",
+    "links": {
+      "Paper": "https://doi.org/10.1109/TCSVT.2025.3600922"
+    },
+    "image": "papers/2025-IEEE TCSVT-Non-Local Guided Neural Fields for 4D CT Reconstruction/media/main.webp",
+    "cover": "papers/2025-IEEE TCSVT-Non-Local Guided Neural Fields for 4D CT Reconstruction/media/cover.webp",
+    "category": "ai",
+    "selected": false,
+    "abstract": "Dynamic CT reconstruction plays a crucial role in both medical and industrial applications. However, existing 4D CT reconstruction methods typically rely on complex regularization techniques or external large-scale training datasets, posing challenges for reconstruction quality and generalization when handling complex object motion and varied imaging modes. Neural Radiance Fields (NeRF) offer a promising approach to dynamic CT reconstruction, but existing NeRF-based methods often assume that the scene is low-rank, limiting their representation capabilities. To address these issues, we propose NG-NeRF. First, we combine 3D and 4D hash grids for scene representation, effectively reducing temporal redundancy in static regions of dynamic scenes while improving the model’s representation capabilities and efficiency. Next, we design a non-local hash attention module to establish non-local dependencies between the features of different hash grids. This guides the model to adaptively select features based on hash table load information, significantly alleviating hash collisions and achieving the decoupling of dynamic and static regions. Besides, we introduce global continuity by employing mask positional encoding, which helps reduce the noise often introduced by grid features. Our experimental results on medical and industrial datasets demonstrate that the proposed method outperforms existing state-of-the-art methods by 5.84 dB and 3.4 dB, respectively, and exhibits excellent generalization ability across different 4D CT scenarios.",
+    "bibtex": ""
+  },
+  {
+    "id": "deblur",
+    "short": "DeblurTomo",
+    "title": "DeblurTomo: Self-Supervised Computed Tomography Reconstruction from Blurry Images",
+    "authors": "Qingyang Zhou, Guofeng Lu, Yunfan Ye†, Zhiping Cai",
+    "venue": "Computers, Materials & Continua",
+    "year": 2025,
+    "theme": "visual",
+    "desc": "DeblurTomo reconstructs sharp CT volumes from blurry projections through self-supervised neural representations and learned ray corrections, without external training data or blur measurements.",
+    "links": {
+      "Paper": "https://doi.org/10.32604/cmc.2025.066810"
+    },
+    "image": "papers/2025-CMC-DeblurTomo：Self-Supervised Computed Tomography Reconstruction from Blurry Images/media/main.webp",
+    "category": "ai",
+    "selected": false,
+    "abstract": "Computed Tomography (CT) reconstruction is essential in medical imaging and other engineering fields. However, blurring of the projection during CT imaging can lead to artifacts in the reconstructed images. Projection blur combines factors such as larger ray sources, scattering and imaging system vibration. To address the problem, we propose DeblurTomo, a novel self-supervised learning-based deblurring and reconstruction algorithm that efficiently reconstructs sharp CT images from blurry input without needing external data and blur measurement. Specifically, we constructed a coordinate-based implicit neural representation reconstruction network, which can map the coordinates to the attenuation coefficient in the reconstructed space for more convenient ray representation. Then, we model the blur as a weighted sum of offset rays and design the Ray Correction Network (RCN) and Weight Proposal Network (WPN) to fit these rays and their weights by multi-view consistency and geometric information, thereby extending 2D deblurring to 3D space. In the training phase, we use the blurry input as the supervision signal to optimize the reconstruction network, the RCN, and the WPN simultaneously. Extensive experiments on the widely used synthetic dataset show that DeblurTomo performs superiorly on the limited-angle and sparse-view in the simulated blurred scenarios. Further experiments on real datasets demonstrate the superiority of our method in practical scenarios.",
+    "bibtex": "",
+    "date": "2025-07-03",
+    "cover": "papers/2025-CMC-DeblurTomo：Self-Supervised Computed Tomography Reconstruction from Blurry Images/media/cover.webp"
   },
   {
     "id": "allvb",
@@ -257,6 +280,7 @@
     "desc": "ALLVB evaluates nine long-video understanding capabilities using 1,376 videos averaging nearly two hours and 252,000 question–answer pairs, revealing limitations of advanced multimodal models.",
     "links": {
       "Paper": "https://doi.org/10.1609/aaai.v39i7.32775",
+      "Preprint": "https://arxiv.org/abs/2503.07298",
       "Dataset": "https://huggingface.co/datasets/ALLVB/ALLVB"
     },
     "image": "papers/2025-AAAI-ALLVB：All-in-One Long Video Understanding Benchmark/media/main.jpg",
@@ -278,7 +302,8 @@
     "desc": "STNF4D represents dynamic CT scenes with compact, orthogonal hash-grid volumes. A spatiotemporal transformer guides feature selection and optimization to mitigate reconstruction artifacts and improve image quality.",
     "links": {
       "Paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33177",
-      "Project Page": "https://qingyangzhou69.github.io/STNF4D/"
+      "Project Page": "https://qingyangzhou69.github.io/STNF4D/",
+      "Code": "https://github.com/qingyangzhou69/STNF4D_code"
     },
     "image": "papers/2025-AAAI-Spatiotemporal-Aware Neural Fields for Dynamic CT Reconstruction/media/poster.webp",
     "cover": "papers/2025-AAAI-Spatiotemporal-Aware Neural Fields for Dynamic CT Reconstruction/media/poster.webp",
@@ -298,39 +323,19 @@
     "title": "Integrating conceptual and visual representations with domain expertise for scalable visual plagiarism detection",
     "authors": "Shenglan Cui, Zhixiong Liu, Fang Liu†, Yunfan Ye, Mohan Zhang",
     "venue": "Expert Systems with Applications",
-    "year": 2025,
-    "date": "2025-04",
+    "year": 2024,
+    "date": "2024-12-16",
     "theme": "design",
     "desc": "A multi-grained plagiarism detection framework retrieves conceptually similar artworks and matches salient visual elements using expert-defined criteria, with poster design as a running case.",
     "links": {
       "Paper": "https://doi.org/10.1016/j.eswa.2024.125974"
     },
-    "image": "papers/2025-ESWA-Integrating conceptual and visual representations with domain expertise for scalable visual plagiarism detection/media/main.webp",
-    "cover": "papers/2025-ESWA-Integrating conceptual and visual representations with domain expertise for scalable visual plagiarism detection/media/cover.webp",
+    "image": "papers/2024-ESWA-Integrating conceptual and visual representations with domain expertise for scalable visual plagiarism detection/media/main.webp",
+    "cover": "papers/2024-ESWA-Integrating conceptual and visual representations with domain expertise for scalable visual plagiarism detection/media/cover.webp",
     "category": "ai",
     "selected": false,
     "abstract": "The broad sharing and rapid dissemination of digital artworks have aggravated plagiarism issues, raising significant concerns about original creation and copyright protection. However, the mode of plagiarism remains unexplored, leading to unsatisfactory outcomes of existing methods based on duplicate or similarity checks. In this study, using poster design as a running case, we propose an expertise-based multi-grained detection framework that integrates conceptual (coarse-grained) and visual (fine-grained) representations to identify suspect cases. First, a contrastive learning-driven multi-modal pre-training framework for coarse-grained retrieval is used to collect images that share similar concepts. Second, in collaboration with domain experts, we integrate a simple yet effective valuable object extraction method and fine-grained feature matching that relies on visual plagiarism criteria. Experimental results demonstrate that our method outperforms the existing visual plagiarism detection methods, and image retrieval method. We also compare our method with the chatGPT for evaluating artwork plagiarism. Furthermore, we propose three potential application scenarios and discuss how to develop technology-based creativity protection methods.",
     "bibtex": ""
-  },
-  {
-    "id": "deblur",
-    "short": "DeblurTomo",
-    "title": "DeblurTomo: Self-Supervised Computed Tomography Reconstruction from Blurry Images",
-    "authors": "Qingyang Zhou, Guofeng Lu, Yunfan Ye†, Zhiping Cai",
-    "venue": "Computers, Materials & Continua",
-    "year": 2025,
-    "theme": "visual",
-    "desc": "DeblurTomo reconstructs sharp CT volumes from blurry projections through self-supervised neural representations and learned ray corrections, without external training data or blur measurements.",
-    "links": {
-      "Paper": "https://doi.org/10.32604/cmc.2025.066810"
-    },
-    "image": "papers/2025-CMC-DeblurTomo：Self-Supervised Computed Tomography Reconstruction from Blurry Images/media/main.webp",
-    "category": "ai",
-    "selected": false,
-    "abstract": "Computed Tomography (CT) reconstruction is essential in medical imaging and other engineering fields. However, blurring of the projection during CT imaging can lead to artifacts in the reconstructed images. Projection blur combines factors such as larger ray sources, scattering and imaging system vibration. To address the problem, we propose DeblurTomo, a novel self-supervised learning-based deblurring and reconstruction algorithm that efficiently reconstructs sharp CT images from blurry input without needing external data and blur measurement. Specifically, we constructed a coordinate-based implicit neural representation reconstruction network, which can map the coordinates to the attenuation coefficient in the reconstructed space for more convenient ray representation. Then, we model the blur as a weighted sum of offset rays and design the Ray Correction Network (RCN) and Weight Proposal Network (WPN) to fit these rays and their weights by multi-view consistency and geometric information, thereby extending 2D deblurring to 3D space. In the training phase, we use the blurry input as the supervision signal to optimize the reconstruction network, the RCN, and the WPN simultaneously. Extensive experiments on the widely used synthetic dataset show that DeblurTomo performs superiorly on the limited-angle and sparse-view in the simulated blurred scenarios. Further experiments on real datasets demonstrate the superiority of our method in practical scenarios.",
-    "bibtex": "",
-    "date": "2025",
-    "cover": "papers/2025-CMC-DeblurTomo：Self-Supervised Computed Tomography Reconstruction from Blurry Images/media/cover.webp"
   },
   {
     "id": "crosshand",
@@ -344,8 +349,8 @@
     "desc": "A gripper-agnostic policy predicts finger-level keypoint motions and adapts them to individual dexterous hands, enabling reaching and grasping skills to transfer across different robotic grippers.",
     "links": {
       "Paper": "https://doi.org/10.1007/978-3-031-73404-5_16",
-      "Project Page": "https://qijinshe.github.io/IBS-Retargeting.github.io/",
-      "Preprint": "https://arxiv.org/abs/2404.09150"
+      "Preprint": "https://arxiv.org/abs/2404.09150",
+      "Project Page": "https://qijinshe.github.io/IBS-Retargeting.github.io/"
     },
     "image": "papers/2024-ECCV-Learning Cross-Hand Policies of High-DOF Reaching and Grasping/media/poster.webp",
     "cover": "papers/2024-ECCV-Learning Cross-Hand Policies of High-DOF Reaching and Grasping/media/poster.webp",
@@ -380,26 +385,6 @@
     "bibtex": ""
   },
   {
-    "id": "template",
-    "short": "Template Matching",
-    "title": "Learning Accurate Template Matching with Differentiable Coarse-to-Fine Correspondence Refinement",
-    "authors": "Zhirui Gao, Renjiao Yi, Zheng Qin, Yunfan Ye, Chenyang Zhu, Kai Xu†",
-    "venue": "Computational Visual Media",
-    "year": 2024,
-    "theme": "visual",
-    "desc": "A differentiable coarse-to-fine correspondence framework aligns mask templates with grayscale images, combining edge-aware features and subpixel refinement for accurate geometric matching in challenging industrial scenes.",
-    "links": {
-      "Paper": "https://doi.org/10.1007/s41095-023-0333-9"
-    },
-    "image": "papers/2024-CVM-Learning accurate template matching with differentiable coarse-to-fine correspondence refinement/media/main.jpg",
-    "cover": "papers/2024-CVM-Learning accurate template matching with differentiable coarse-to-fine correspondence refinement/media/cover.webp",
-    "category": "ai",
-    "selected": false,
-    "abstract": "Template matching is a fundamental task in computer vision and has been studied for decades. It plays an essential role in manufacturing industry for estimating the poses of different parts, facilitating downstream tasks such as robotic grasping. Existing methods fail when the template and source images have different modalities, cluttered backgrounds, or weak textures. They also rarely consider geometric transformations via homographies, which commonly exist even for planar industrial parts. To tackle the challenges, we propose an accurate template matching method based on differentiable coarse-to-fine correspondence refinement. We use an edge-aware module to overcome the domain gap between the mask template and the grayscale image, allowing robust matching. An initial warp is estimated using coarse correspondences based on novel structure-aware information provided by transformers. This initial alignment is passed to a refinement network using references and aligned images to obtain sub-pixel level correspondences which are used to give the final geometric transformation. Extensive evaluation shows that our method to be significantly better than state-of-the-art methods and baselines, providing good generalization ability and visually plausible results even on unseen real data.",
-    "bibtex": "",
-    "date": "2024-04"
-  },
-  {
     "id": "diff",
     "short": "DiffusionEdge",
     "title": "DiffusionEdge: Diffusion Probabilistic Model for Crisp Edge Detection",
@@ -410,6 +395,7 @@
     "desc": "DiffusionEdge adapts latent diffusion to general edge detection, producing crisp and accurate boundaries without post-processing. A decoupled denoising architecture and adaptive Fourier filtering support efficient inference.",
     "links": {
       "Paper": "https://ojs.aaai.org/index.php/AAAI/article/view/28490",
+      "Preprint": "https://arxiv.org/abs/2401.02032",
       "Code": "https://github.com/GuHuangAI/DiffusionEdge",
       "News": "https://mp.weixin.qq.com/s/rHMO1nFCvz44tLVcpDWOPw"
     },
@@ -422,25 +408,25 @@
     "date": "2024-03-24"
   },
   {
-    "id": "watermark",
-    "short": "Patch-level Watermarking",
-    "title": "Fixing the Double Agent Vulnerability of Deep Watermarking: A Patch-Level Solution against Artwork Plagiarism",
-    "authors": "Yuanjing Luo*, Tongqing Zhou*, Shenglan Cui, Yunfan Ye, Fang Liu†, Zhiping Cai",
-    "venue": "IEEE TCSVT",
+    "id": "template",
+    "short": "Template Matching",
+    "title": "Learning Accurate Template Matching with Differentiable Coarse-to-Fine Correspondence Refinement",
+    "authors": "Zhirui Gao, Renjiao Yi, Zheng Qin, Yunfan Ye, Chenyang Zhu, Kai Xu†",
+    "venue": "Computational Visual Media",
     "year": 2024,
-    "theme": "generation",
-    "desc": "DIPW embeds copyright evidence in feature-rich artwork patches, improving resistance to deliberate plagiarism while preserving watermark secrecy and imperceptibility.",
+    "theme": "visual",
+    "desc": "A differentiable coarse-to-fine correspondence framework aligns mask templates with grayscale images, combining edge-aware features and subpixel refinement for accurate geometric matching in challenging industrial scenes.",
     "links": {
-      "Paper": "https://doi.org/10.1109/TCSVT.2023.3295895",
-      "Code": "https://github.com/1024yy/DIPW"
+      "Paper": "https://doi.org/10.1007/s41095-023-0333-9",
+      "Preprint": "https://arxiv.org/abs/2303.08438"
     },
-    "image": "papers/2024-IEEE TCSVT-Fixing the Double Agent Vulnerability of Deep Watermarking：A Patch-Level Solution Against Artwork Plagiarism/media/main.jpg",
-    "cover": "papers/2024-IEEE TCSVT-Fixing the Double Agent Vulnerability of Deep Watermarking：A Patch-Level Solution Against Artwork Plagiarism/media/cover.webp",
+    "image": "papers/2024-CVM-Learning accurate template matching with differentiable coarse-to-fine correspondence refinement/media/main.jpg",
+    "cover": "papers/2024-CVM-Learning accurate template matching with differentiable coarse-to-fine correspondence refinement/media/cover.webp",
     "category": "ai",
     "selected": false,
-    "abstract": "Increasing artwork plagiarism incidents stresses the urgent need for proper copyright protection on behalf of the creators. The latest development in this context focuses on embedding watermarks via deep encoder-decoder networks. However, we find that deep watermarking has a serious vulnerability on its robustness when facing deliberate plagiarism. To manifest it, we construct an attack that misuses watermarking encoder as a plagiarism lookout for bypassing copyright detection. As a remedy, we propose a patch-level deep watermarking framework (DIPW) to retain copyright evidence in essential patches with plagiarism resistance, inspired by a user study observation that subject elements in artworks are the principal plagiarism entities. Technically, DIPW adaptively finds the embedding patches by identifying a subset of non-overlapping and feature-rich objects; and tailors the model with dual-distortion losses and adversarial plagiarism noise injection for robustness. Experimental results demonstrate the superiority of DIPW in facilitating better robustness, secrecy, and imperceptibility with acceptable time burden.",
+    "abstract": "Template matching is a fundamental task in computer vision and has been studied for decades. It plays an essential role in manufacturing industry for estimating the poses of different parts, facilitating downstream tasks such as robotic grasping. Existing methods fail when the template and source images have different modalities, cluttered backgrounds, or weak textures. They also rarely consider geometric transformations via homographies, which commonly exist even for planar industrial parts. To tackle the challenges, we propose an accurate template matching method based on differentiable coarse-to-fine correspondence refinement. We use an edge-aware module to overcome the domain gap between the mask template and the grayscale image, allowing robust matching. An initial warp is estimated using coarse correspondences based on novel structure-aware information provided by transformers. This initial alignment is passed to a refinement network using references and aligned images to obtain sub-pixel level correspondences which are used to give the final geometric transformation. Extensive evaluation shows that our method to be significantly better than state-of-the-art methods and baselines, providing good generalization ability and visually plausible results even on unseen real data.",
     "bibtex": "",
-    "date": "2024-03"
+    "date": "2024-01-03"
   },
   {
     "id": "stedge",
@@ -453,6 +439,7 @@
     "desc": "STEdge learns edge detectors from unlabeled images through multilayer consistency regularization and iterative self-teaching. The framework demonstrates strong cross-dataset generalization with lightweight target-dataset refinement.",
     "links": {
       "Paper": "https://doi.org/10.1109/TNNLS.2023.3292905",
+      "Preprint": "https://arxiv.org/abs/2201.05121",
       "Code": "https://github.com/yunfan1202/STEdge"
     },
     "image": "papers/2023-IEEE TNNLS-STEdge：Self-Training Edge Detection With Multilayer Teaching and Regularization/media/main.png",
@@ -462,32 +449,6 @@
     "abstract": "Learning-based edge detection has hereunto been strongly supervised with pixel-wise annotations which are tedious to obtain manually. We study the problem of self-training edge detection, leveraging the untapped wealth of large-scale unlabeled image datasets. We design a self-supervised framework with multilayer regularization and self-teaching. In particular, we impose a consistency regularization which enforces the outputs from each of the multiple layers to be consistent for the input image and its perturbed counterpart. We adopt L0-smoothing as the “perturbation” to encourage edge prediction lying on salient boundaries following the cluster assumption in self-supervised learning. Meanwhile, the network is trained with multilayer supervision by pseudo labels which are initialized with Canny edges and then iteratively refined by the network as the training proceeds. The regularization and self-teaching together attain a good balance of precision and recall, leading to a significant performance boost over supervised methods, with lightweight refinement on the target dataset. Through extensive experiments, our method demonstrates strong cross-dataset generality and can improve the original performance of edge detectors after self-training and fine-tuning.",
     "bibtex": "",
     "date": "2023-07-19"
-  },
-  {
-    "id": "nef",
-    "short": "Neural Edge Fields",
-    "title": "NEF: Neural Edge Fields for 3D Parametric Curve Reconstruction from Multi-view Images",
-    "authors": "Yunfan Ye, Renjiao Yi, Zhirui Gao, Chenyang Zhu, Zhiping Cai, Kai Xu†",
-    "venue": "CVPR",
-    "year": 2023,
-    "theme": "visual",
-    "desc": "NEF learns a view-independent neural field of 3D edges from calibrated multi-view images and extracts editable parametric curves, without 3D edge annotations or explicit cross-view correspondences.",
-    "links": {
-      "Paper": "https://openaccess.thecvf.com/content/CVPR2023/papers/Ye_NEF_Neural_Edge_Fields_for_3D_Parametric_Curve_Reconstruction_From_CVPR_2023_paper.pdf",
-      "Code": "https://github.com/yunfan1202/NEF_code",
-      "Project Page": "https://yunfan1202.github.io/NEF/"
-    },
-    "image": "papers/2023-CVPR-NEF：Neural Edge Fields for 3D Parametric Curve Reconstruction from Multi-View Images/media/poster.webp",
-    "cover": "papers/2023-CVPR-NEF：Neural Edge Fields for 3D Parametric Curve Reconstruction from Multi-View Images/media/poster.webp",
-    "category": "ai",
-    "selected": true,
-    "abstract": "We study the problem of reconstructing 3D feature curves of an object from a set of calibrated multi-view images. To do so, we learn a neural implicit field representing the density distribution of 3D edges which we refer to as Neural Edge Field (NEF). Inspired by NeRF [20], NEF is optimized with a view-based rendering loss where a 2D edge map is rendered at a given view and is compared to the ground-truth edge map extracted from the image of that view. The rendering-based differentiable optimization of NEF fully exploits 2D edge detection, without needing a supervision of 3D edges, a 3D geometric operator or cross-view edge correspondence. Several technical designs are devised to ensure learning a range-limited and view-independent NEF for robust edge extraction. The final parametric 3D curves are extracted from NEF with an iterative optimization method. On our benchmark with synthetic data, we demonstrate that NEF outperforms existing state-of-the-art methods on all metrics. Project page: https://yunfan1202.github.io/NEF/.",
-    "bibtex": "",
-    "motion": {
-      "type": "video",
-      "src": "papers/2023-CVPR-NEF：Neural Edge Fields for 3D Parametric Curve Reconstruction from Multi-View Images/media/clip.mp4"
-    },
-    "date": "2023-06"
   },
   {
     "id": "crisp",
@@ -500,6 +461,7 @@
     "desc": "This work identifies noisy human-labeled edges as a major cause of thick predictions. Canny-guided label refinement enables existing edge detectors to produce sharper boundaries without non-maximal suppression.",
     "links": {
       "Paper": "https://doi.org/10.1109/TIP.2023.3289296",
+      "Preprint": "https://arxiv.org/abs/2306.15172",
       "Code": "https://github.com/yunfan1202/Delving-into-Crispness"
     },
     "image": "papers/2023-IEEE TIP-Delving Into Crispness：Guided Label Refinement for Crisp Edge Detection/media/main.png",
@@ -508,7 +470,34 @@
     "selected": true,
     "abstract": "Learning-based edge detection usually suffers from predicting thick edges. Through extensive quantitative study with a new edge crispness measure, we find that noisy human-labeled edges are the main cause of thick predictions. Based on this observation, we advocate that more attention should be paid on label quality than on model design to achieve crisp edge detection. To this end, we propose an effective Canny-guided refinement of human-labeled edges whose result can be used to train crisp edge detectors. Essentially, it seeks for a subset of over-detected Canny edges that best align human labels. We show that several existing edge detectors can be turned into a crisp edge detector through training on our refined edge maps. Experiments demonstrate that deep models trained with refined edges achieve significant performance boost of crispness from 17.4% to 30.6%. With the PiDiNet backbone, our method improves ODS and OIS by 12.2% and 12.6% on the Multicue dataset, respectively, without relying on non-maximal suppression. We further conduct experiments and show the superiority of our crisp edge detection for optical flow estimation and image segmentation.",
     "bibtex": "",
-    "date": "2023"
+    "date": "2023-06-29"
+  },
+  {
+    "id": "nef",
+    "short": "Neural Edge Fields",
+    "title": "NEF: Neural Edge Fields for 3D Parametric Curve Reconstruction from Multi-view Images",
+    "authors": "Yunfan Ye, Renjiao Yi, Zhirui Gao, Chenyang Zhu, Zhiping Cai, Kai Xu†",
+    "venue": "CVPR",
+    "year": 2023,
+    "theme": "visual",
+    "desc": "NEF learns a view-independent neural field of 3D edges from calibrated multi-view images and extracts editable parametric curves, without 3D edge annotations or explicit cross-view correspondences.",
+    "links": {
+      "Paper": "https://openaccess.thecvf.com/content/CVPR2023/papers/Ye_NEF_Neural_Edge_Fields_for_3D_Parametric_Curve_Reconstruction_From_CVPR_2023_paper.pdf",
+      "Preprint": "https://arxiv.org/abs/2303.07653",
+      "Project Page": "https://yunfan1202.github.io/NEF/",
+      "Code": "https://github.com/yunfan1202/NEF_code"
+    },
+    "image": "papers/2023-CVPR-NEF：Neural Edge Fields for 3D Parametric Curve Reconstruction from Multi-View Images/media/poster.webp",
+    "cover": "papers/2023-CVPR-NEF：Neural Edge Fields for 3D Parametric Curve Reconstruction from Multi-View Images/media/poster.webp",
+    "category": "ai",
+    "selected": true,
+    "abstract": "We study the problem of reconstructing 3D feature curves of an object from a set of calibrated multi-view images. To do so, we learn a neural implicit field representing the density distribution of 3D edges which we refer to as Neural Edge Field (NEF). Inspired by NeRF [20], NEF is optimized with a view-based rendering loss where a 2D edge map is rendered at a given view and is compared to the ground-truth edge map extracted from the image of that view. The rendering-based differentiable optimization of NEF fully exploits 2D edge detection, without needing a supervision of 3D edges, a 3D geometric operator or cross-view edge correspondence. Several technical designs are devised to ensure learning a range-limited and view-independent NEF for robust edge extraction. The final parametric 3D curves are extracted from NEF with an iterative optimization method. On our benchmark with synthetic data, we demonstrate that NEF outperforms existing state-of-the-art methods on all metrics. Project page: https://yunfan1202.github.io/NEF/.",
+    "bibtex": "",
+    "motion": {
+      "type": "video",
+      "src": "papers/2023-CVPR-NEF：Neural Edge Fields for 3D Parametric Curve Reconstruction from Multi-View Images/media/clip.mp4"
+    },
+    "date": "2023-06"
   },
   {
     "id": "ceramics",
@@ -528,6 +517,27 @@
     "selected": false,
     "abstract": "When viewing ancient artworks, people try to build connections with them to ‘read’ the correct messages from the past. A proper descriptive caption is essential for viewers to attain universal understanding and cognitive appreciation. Recent advance in tailoring deep learning for image analysis predominately focuses on generating captions for natural images. However, these relevant techniques are ill-suited for interpreting ancient artworks, which exhibit differential appearances, various design functions, and more importantly, implicit cultural metaphors, hardly summarized in a short caption/sentence. This work presents the design and implementation of a novel framework, termed as ARTalk, for comprehensive image captioning for ancient artworks, with ceramics as the running case. First, we launch an exploratory study on understanding ancient artwork captions, elaborate 15 factors via semi-structural discussion with experts, and form a dedicated caption template with statistical importance analysis on factors. Second, we build a dataset (i.e., CArt15K) with factor-granularity annotations on visuals and texts of ceramics. Third, we jointly fine-tune multiple deep networks for automatic factor extraction and construct a knowledge graph for metaphor inference. We train the networks on CArt15K, evaluate performance by comparing with the baselines, and conduct qualitative analysis on practical generation. We have also implemented a prototype of ARTalk for interactively assisting experts in caption generation. We will release the CArt15K dataset for further research.",
     "bibtex": "",
-    "date": "2023-12"
+    "date": "2023-09-23"
+  },
+  {
+    "id": "watermark",
+    "short": "Patch-level Watermarking",
+    "title": "Fixing the Double Agent Vulnerability of Deep Watermarking: A Patch-Level Solution against Artwork Plagiarism",
+    "authors": "Yuanjing Luo*, Tongqing Zhou*, Shenglan Cui, Yunfan Ye, Fang Liu†, Zhiping Cai",
+    "venue": "IEEE TCSVT",
+    "year": 2023,
+    "theme": "generation",
+    "desc": "DIPW embeds copyright evidence in feature-rich artwork patches, improving resistance to deliberate plagiarism while preserving watermark secrecy and imperceptibility.",
+    "links": {
+      "Paper": "https://doi.org/10.1109/TCSVT.2023.3295895",
+      "Code": "https://github.com/1024yy/DIPW"
+    },
+    "image": "papers/2023-IEEE TCSVT-Fixing the Double Agent Vulnerability of Deep Watermarking：A Patch-Level Solution Against Artwork Plagiarism/media/main.jpg",
+    "cover": "papers/2023-IEEE TCSVT-Fixing the Double Agent Vulnerability of Deep Watermarking：A Patch-Level Solution Against Artwork Plagiarism/media/cover.webp",
+    "category": "ai",
+    "selected": false,
+    "abstract": "Increasing artwork plagiarism incidents stresses the urgent need for proper copyright protection on behalf of the creators. The latest development in this context focuses on embedding watermarks via deep encoder-decoder networks. However, we find that deep watermarking has a serious vulnerability on its robustness when facing deliberate plagiarism. To manifest it, we construct an attack that misuses watermarking encoder as a plagiarism lookout for bypassing copyright detection. As a remedy, we propose a patch-level deep watermarking framework (DIPW) to retain copyright evidence in essential patches with plagiarism resistance, inspired by a user study observation that subject elements in artworks are the principal plagiarism entities. Technically, DIPW adaptively finds the embedding patches by identifying a subset of non-overlapping and feature-rich objects; and tailors the model with dual-distortion losses and adversarial plagiarism noise injection for robustness. Experimental results demonstrate the superiority of DIPW in facilitating better robustness, secrecy, and imperceptibility with acceptable time burden.",
+    "bibtex": "",
+    "date": "2023-07-17"
   }
 ]
